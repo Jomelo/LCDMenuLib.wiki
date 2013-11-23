@@ -25,4 +25,19 @@ Mit der LCDMenuLib kann ein Menü mit mehreren Ebenen erstellt werden. Es werden
 * die letzte Position beim zurückgehen durch die Ebenen wird gespeichert
 * Funktionsnamen von vorgegebenen Funktionen werden graphisch hervorgehoben
 * es werden keine graphischen Displays unterstützt
+
+![LCD Menu Lib](http://jomelo.de/r/arduino/images/bild1.jpg)
+
+![LCD Menu Lib](http://jomelo.de/r/arduino/images/bild2.jpg)
+
+![LCD Menu Lib](http://jomelo.de/r/arduino/images/bild3.jpg)
+
+![LCD Menu Lib](http://jomelo.de/r/arduino/images/bild4.jpg)
+
+![LCD Menu Lib](http://jomelo.de/r/arduino/images/bild5.jpg)
+
+**3. Einbindung der Lib in die Arduino Umgebung:**
+Die Lib befindet sich am Ende des ersten Beitrages und muss heruntergeladen werden. Anschließend wird das Archiv entpackt und in das Verzeichnis arduino/libraries/ kopiert. Hierbei muss darauf geachtet werden, dass der Ordner LCDMenuLib direkt die *.h und *.cpp Dateien enthält und kein weiterer Unterordner mit der Bezeichnung "LCDMenuLib" existiert. Nach dem Einbinden der Lib muss, falls die Software gestartet war, die Software neugestartet werden. Der Beispiel Code kann über  Datei->Beispiele->LCDMenuLib->lcdml oder lcdml_i2c aufgerufen werden.
+
+
  

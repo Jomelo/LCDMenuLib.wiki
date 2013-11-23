@@ -39,5 +39,12 @@ Mit der LCDMenuLib kann ein Menü mit mehreren Ebenen erstellt werden. Es werden
 **3. Einbindung der Lib in die Arduino Umgebung:**
 Die Lib befindet sich am Ende des ersten Beitrages und muss heruntergeladen werden. Anschließend wird das Archiv entpackt und in das Verzeichnis arduino/libraries/ kopiert. Hierbei muss darauf geachtet werden, dass der Ordner LCDMenuLib direkt die *.h und *.cpp Dateien enthält und kein weiterer Unterordner mit der Bezeichnung "LCDMenuLib" existiert. Nach dem Einbinden der Lib muss, falls die Software gestartet war, die Software neugestartet werden. Der Beispiel Code kann über  Datei->Beispiele->LCDMenuLib->lcdml oder lcdml_i2c aufgerufen werden.
 
+**4. Schnittstellen:**
+Seit der letzten Version wird außer der LiquidCrystal Lib noch die LiqudiCrystal_New Lib 1.2.1 unterstützt. Diese verbessert die Ausführungsgeschwindigkeit der alten Lib und bringt neue Schnittstellen mit sich. Alle Funktionen sind zur "alten" Lib compatibel zudem werden I2C und ShiftRegister unterstützt. Um die neuen Schnittstellen nutzen zu können muss die LCDMenuLib___config.h im Lib Verzeichnis geöffnet werden. In dieser befindet sich ein #define welches verschiedene Zahlenwerte annehmen kann. Mit den Werten wird die Schnittstelle festgelegt.
+Je Nach Schnittstellenkonfiguration müssen eventuell die folgenden Konstanten definiert werden
+
+
+
+
 
  

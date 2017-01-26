@@ -1,6 +1,7 @@
 **LCDML - Menu Init**
 
-`// menu element count - last element id
+`
+// menu element count - last element id
  // this value must be the same as the last menu element
  // the first element starts with 
 #define _LCDML_DISP_cnt XX 
